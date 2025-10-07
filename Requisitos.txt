@@ -1,0 +1,6 @@
+# Pre-req: Git/Github Desktop
+# Instalar o WSL2 (Windows)
+# Instalar o Docker Desktop
+# Instalar Node.js
+# Playwright
+# Instalar o archiver
